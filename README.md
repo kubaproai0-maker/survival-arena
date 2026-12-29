@@ -23,6 +23,9 @@
 Projekt je zveřejněn pod licencí **MIT**.
 
 
+
+
+
 # Survival Arena(EN)
 
 A 2D arena-survival action game that runs in a web browser and is contained entirely within a single `index.html` file. The game utilizes the HTML5 Canvas API and features a dark, neon-inspired aesthetic.
